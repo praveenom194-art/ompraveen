@@ -1,0 +1,6 @@
+{
+  "name": "Daybook",
+  "description": "Daily expense ledger with natural-language quick-entry prompts, budget pacing, and spending analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
